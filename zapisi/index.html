@@ -175,7 +175,7 @@ document.addEventListener('click', function (e) {
     <div class="pk"><div><b>Bronze</b><strong>$490</strong></div><div><b>Silver</b><strong>$749</strong></div><div class="gold"><b>Gold</b><strong>$1 500</strong></div></div>
     <a class="more" href="https://svettutest.github.io/#modules" target="_blank" rel="noopener">Что входит в каждый пакет →</a><br>
     <a class="btn js-bron" id="bron" href="https://t.me/yasko_efir_bot?start=pay_2012_efir_stranica">Забронировать место за $10 →</a><br>
-    <a class="btn2" id="vlad" href="https://svettutest.github.io/efir-yasko/v/zapisi/k/stranica">Вопросы? Написать Владу →</a>
+    <a class="btn2" id="vlad" href="https://t.me/Vlad_yasko?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%92%D0%BB%D0%B0%D0%B4!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%20%D0%BF%D1%80%D0%BE%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8%20%D0%B2%D0%BE%D1%80%D0%BA%D1%88%D0%BE%D0%BF%D0%B0%20(%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B5%D0%B9).%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C%3A">Вопросы? Написать Владу →</a>
   </section>
 
   <div class="sticky"><a class="btn js-bron" href="https://t.me/yasko_efir_bot?start=pay_2012_efir_stranica">Забронировать место за $10</a></div>
@@ -186,7 +186,7 @@ document.addEventListener('click', function (e) {
   // Откуда пришёл человек: ?s=<канал> (yaskocrypto, yasko_efiry, u_anton_prylipkin…). Идёт в метки брони, «Написать Владу» и подарков.
   var s = (new URLSearchParams(location.search).get('s') || 'stranica').toLowerCase().replace(/[^a-z0-9_]/g, '').slice(0, 40) || 'stranica';
   document.querySelectorAll('.js-bron').forEach(function (a) { a.href = 'https://t.me/yasko_efir_bot?start=pay_2012_efir_' + s; });
-  document.getElementById('vlad').href = 'https://svettutest.github.io/efir-yasko/v/zapisi/k/' + s;
+  
   document.querySelectorAll('.gift').forEach(function (a) { var u = new URL(a.dataset.gift); u.searchParams.set('src', 'zapisi_stranica_' + s); a.href = u.href; });
   document.querySelectorAll('.player').forEach(function (p) {
     p.addEventListener('click', function () {

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Записи воркшопа «AI-агенты, которые приносят деньги» · Влад Ясько</title>
-<meta name="description" content="Три вечера воркшопа Влада Ясько в записи, подарки и бронь места в AI-Оператор.">
+<meta name="description" content="Три вечера воркшопа Влада Ясько в записи и подарки.">
 <meta property="og:title" content="Записи воркшопа «AI-агенты, которые приносят деньги»">
-<meta property="og:description" content="Три вечера в записи, 3 подарка и бронь места в AI-Оператор за $10.">
+<meta property="og:description" content="Три вечера в записи и 3 подарка.">
 <meta property="og:image" content="https://i.ytimg.com/vi/Um53azMef0U/hqdefault.jpg">
 <style>
   :root { --bg:#111214; --card:#1a1b1f; --text:#f4f4f5; --muted:#a1a1aa; --yellow:#f5d90a; --blue:#1f6bff; }
@@ -113,7 +113,7 @@ document.addEventListener('click', function (e) {
       <h1>AI-агенты, которые <b>приносят деньги</b></h1>
       <p class="lead">Три вечера воркшопа Влада Ясько в записи: агенты при всех собирают приложения, сайты и ролики для настоящих бизнесов.</p>
       <div class="facts"><span>3 вечера в записи</span><span>3 подарка</span><span>Старт обучения 21 декабря</span></div>
-      <div class="hbtns"><a class="ghost" href="#vechera">Смотреть записи ↓</a><a class="btn js-bron" href="https://t.me/yasko_efir_bot?start=pay_2012_efir_stranica">Забронировать место за $10</a></div>
+      <div class="hbtns"><a class="ghost" href="#vechera">Смотреть записи ↓</a><a class="btn" href="https://t.me/aioperator_pay_bot">Купить</a></div>
     </div>
     <div class="photo"><img src="/efir-yasko/zapisi/img/vlad.jpg" alt="Влад Ясько"></div>
   </section>
@@ -171,21 +171,19 @@ document.addEventListener('click', function (e) {
 
   <section class="cta">
     <h2>Обучение AI-Оператор стартует 21 декабря</h2>
-    <p>Место бронируется за <b>$10</b>, бронь идёт в счёт оплаты. Пакет выбираешь потом вместе с менеджером.</p>
     <div class="pk"><div><b>Bronze</b><strong>$490</strong></div><div><b>Silver</b><strong>$749</strong></div><div class="gold"><b>Gold</b><strong>$1 500</strong></div></div>
     <a class="more" href="https://svettutest.github.io/#modules" target="_blank" rel="noopener">Что входит в каждый пакет →</a><br>
-    <a class="btn js-bron" id="bron" href="https://t.me/yasko_efir_bot?start=pay_2012_efir_stranica">Забронировать место за $10 →</a><br>
+    <a class="btn" href="https://t.me/aioperator_pay_bot">Купить →</a><br>
     <a class="btn2" id="vlad" href="https://t.me/Vlad_yasko?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%92%D0%BB%D0%B0%D0%B4!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%20%D0%BF%D1%80%D0%BE%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8%20%D0%B2%D0%BE%D1%80%D0%BA%D1%88%D0%BE%D0%BF%D0%B0%20(%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B5%D0%B9).%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C%3A">Вопросы? Написать Владу →</a>
   </section>
 
-  <div class="sticky"><a class="btn js-bron" href="https://t.me/yasko_efir_bot?start=pay_2012_efir_stranica">Забронировать место за $10</a></div>
+  <div class="sticky"><a class="btn" href="https://t.me/aioperator_pay_bot">Купить</a></div>
 
   <footer><div class="logo">ВЛАД<br>ЯСЬКО</div><div>Записи воркшопа · AI-Оператор</div></footer>
 </main>
 <script>
-  // Откуда пришёл человек: ?s=<канал> (yaskocrypto, yasko_efiry, u_anton_prylipkin…). Идёт в метки брони, «Написать Владу» и подарков.
+  // Откуда пришёл человек: ?s=<канал> (yaskocrypto, yasko_efiry, u_anton_prylipkin…). Идёт в метки подарков.
   var s = (new URLSearchParams(location.search).get('s') || 'stranica').toLowerCase().replace(/[^a-z0-9_]/g, '').slice(0, 40) || 'stranica';
-  document.querySelectorAll('.js-bron').forEach(function (a) { a.href = 'https://t.me/yasko_efir_bot?start=pay_2012_efir_' + s; });
   
   document.querySelectorAll('.gift').forEach(function (a) { var u = new URL(a.dataset.gift); u.searchParams.set('src', 'zapisi_stranica_' + s); a.href = u.href; });
   document.querySelectorAll('.player').forEach(function (p) {

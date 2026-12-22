@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Записи воркшопа «AI-агенты, которые приносят деньги» · Влад Ясько</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Три вечера воркшопа Влада Ясько в записи, подарки и бронь места в AI-Оператор.">
+<meta name="description" content="Три вечера воркшопа Влада Ясько в записи и подарки.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@800;900&family=JetBrains+Mono:wght@500&family=Manrope:wght@500;600&display=block" rel="stylesheet">
@@ -64,8 +64,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .nav a{color:#abafb4;text-decoration:none;font-family:'Fira Sans Extra Condensed',Impact,sans-serif;font-weight:800;
   font-size:calc(25.467px*var(--u));letter-spacing:.3px;line-height:1.1;transition:color .25s;white-space:nowrap}
 .nav a:hover,.nav a:focus-visible,.nav a.is-on{color:#fff}
-.nav a.bron{color:var(--lime)}
-.nav a.bron:hover{color:#e2ff8f}
+.nav a.kupit{color:var(--lime)}
+.nav a.kupit:hover{color:#e2ff8f}
 
 .ring{border:2.1px solid transparent;border-radius:50%;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
   background:linear-gradient(rgba(2,3,6,.93),rgba(2,3,6,.93)) padding-box,
@@ -160,16 +160,16 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .play:hover{transform:scale(1.06)}
 .play:active{transform:scale(.94)}
 
-/* таймер и бронь */
+/* таймер и кнопка «Купить» */
 .book{display:flex;align-items:center;gap:calc(14px*var(--u));margin-top:calc(14px*var(--u));width:calc(520px*var(--u))}
 .cd{display:flex;flex-direction:column;flex:none}
 .cdl{font-size:calc(9.5px*var(--u));letter-spacing:.7px;color:rgba(255,255,255,.62)}
 .cdt{font-size:calc(22px*var(--u));font-weight:500;color:#c6ff33;letter-spacing:.5px;font-variant-numeric:tabular-nums;line-height:1.1;margin-top:calc(3px*var(--u))}
-.bbron{flex:1;min-width:0;display:inline-flex;align-items:center;justify-content:center;height:calc(48px*var(--u));padding:0 calc(14px*var(--u));
+.bkupit{flex:1;min-width:0;display:inline-flex;align-items:center;justify-content:center;height:calc(48px*var(--u));padding:0 calc(14px*var(--u));
   border-radius:12px;background:#c6ff33;color:#0b1402;font-weight:700;font-size:calc(13px*var(--u));letter-spacing:.4px;text-decoration:none;
   white-space:nowrap;box-shadow:0 8px 26px rgba(198,255,51,.18);transition:transform .25s,background .25s}
-.bbron:hover{background:#d8ff6e}
-.bbron:active{transform:scale(.97)}
+.bkupit:hover{background:#d8ff6e}
+.bkupit:active{transform:scale(.97)}
 .book.no-cd .cd{display:none}
 
 /* курсор перетаскивания */
@@ -290,7 +290,7 @@ document.addEventListener('click', function (e) {
       <a href="#" data-go="0">ВЕЧЕР 1</a>
       <a href="#" data-go="1">ВЕЧЕР 2</a>
       <a href="#" data-go="2">ВЕЧЕР 3</a>
-      <a class="bron js-bron" href="https://t.me/yasko_efir_bot?start=pay_2012_efir_stranica" target="_blank" rel="noopener">БРОНЬ $10</a>
+      <a class="kupit" href="https://t.me/aioperator_pay_bot" target="_blank" rel="noopener">КУПИТЬ</a>
       <a class="js-prog" href="https://svettutest.github.io/#modules" target="_blank" rel="noopener">ПРОГРАММА КУРСА</a>
     </nav>
     <a class="prog js-prog" href="https://svettutest.github.io/#modules" target="_blank" rel="noopener">ПРОГРАММА КУРСА <svg class="ne" viewBox="0 0 10 10"><path d="M2.2 7.8 L7.8 2.2 M3.4 2.2 H7.8 V6.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -306,7 +306,7 @@ document.addEventListener('click', function (e) {
       <div class="mask" id="m-desc"><span id="t-desc"></span></div>
       <div class="book" id="book">
         <div class="cd"><span class="cdl mono">ДО 21 ДЕКАБРЯ</span><span class="cdt mono" id="cdt">00:00:00</span></div>
-        <a class="bbron js-bron" href="https://t.me/yasko_efir_bot?start=pay_2012_efir_stranica" target="_blank" rel="noopener">ЗАБРОНИРОВАТЬ УЧАСТИЕ · $10</a>
+        <a class="bkupit" href="https://t.me/aioperator_pay_bot" target="_blank" rel="noopener">КУПИТЬ</a>
       </div>
       <div class="acts">
         <div class="bbtn"><a class="btn" id="btn" href="#">СМОТРЕТЬ ЗАПИСЬ <svg viewBox="0 0 8 9"><path d="M0 0 L8 4.5 L0 9Z" fill="#0b0b0b"/></svg></a><a class="prog2 js-prog" href="https://svettutest.github.io/#modules" target="_blank" rel="noopener">ПРОГРАММА КУРСА <svg class="ne" viewBox="0 0 10 10"><path d="M2.2 7.8 L7.8 2.2 M3.4 2.2 H7.8 V6.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
@@ -342,9 +342,8 @@ var STILL=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var $=function(s){return document.querySelector(s)};
 var hero=$('#hero'), scene=$('#scene'), deck=$('#deck'), cardsEl=$('#cards'), hit=$('#deckhit');
 
-/* метка источника для брони */
+/* метка источника для программы курса */
 var src=(new URLSearchParams(location.search).get('s')||'stranica').replace(/[^a-z0-9_]/gi,'').slice(0,40)||'stranica';
-document.querySelectorAll('.js-bron').forEach(function(a){a.href='https://t.me/yasko_efir_bot?start=pay_2012_efir_'+src;});
 document.querySelectorAll('.js-prog').forEach(function(a){a.href='https://svettutest.github.io/?src=zapisi_stranica_'+src+'#modules';});
 
 /* ---------- ключевые положения карточек (как в образце) ---------- */
